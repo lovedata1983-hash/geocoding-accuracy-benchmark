@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "geocoding-accuracy-benchmark"
+version = "0.1.0"
+description = "Measure geocoding accuracy against official US address points: match rate, error in feet and broken input, with a full run on the US Census geocoder."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "lovedata83" }]
+keywords = ["geocoding", "geocoder accuracy", "benchmark", "address points", "Census geocoder"]
+dependencies = ["numpy>=1.26", "pandas>=2.2", "pyarrow>=15", "requests>=2.31"]
+
+[project.urls]
+Repository = "https://github.com/lovedata1983-hash/geocoding-accuracy-benchmark"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/geocoding_benchmark"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 200
+indent-width = 2
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]

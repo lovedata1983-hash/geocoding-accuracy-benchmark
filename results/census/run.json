@@ -1,0 +1,10 @@
+{
+  "provider": "census",
+  "date": "2026-12-16",
+  "seed": 1,
+  "national_drawn": 9998,
+  "national_used": 9869,
+  "los_angeles_drawn": 4991,
+  "los_angeles_used": 4990,
+  "near_feet": 330
+}

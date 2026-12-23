@@ -1,0 +1,3 @@
+group,addresses,match_rate,near_share,near_low,near_high,median_feet,p90_feet,p95_feet,far_share_of_matches
+United States,9869,0.9099,0.705,0.6957,0.7139,157.4877,604.5442,1023.9161,0.0141
+Los Angeles County,4990,0.9848,0.9261,0.9188,0.9335,116.951,264.8823,360.7515,0.0028
