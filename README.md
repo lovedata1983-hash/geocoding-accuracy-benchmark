@@ -131,3 +131,5 @@ The code is under the Apache License 2.0. For the data see [DATA_LICENSE.md](DAT
 - [National Address Database](https://www.transportation.gov/gis/national-address-database)
 - [TomTom Geocoding API](https://docs.tomtom.com/geocoding-api/documentation/tomtom-orbis-maps/v2/geocode?utm_source=github&utm_medium=referral&utm_content=geocoding-accuracy-benchmark)
 - [awesome-traffic-data: where to get traffic, crash and flow data](https://github.com/lovedata1983-hash/awesome-traffic-data)
+- [drive-time-trade-areas: trade areas in minutes, with the residents and jobs inside](https://github.com/lovedata1983-hash/drive-time-trade-areas)
+- [TomTom example notebooks for traffic and map data](https://github.com/tomtom-international/tomtom-data-examples)
